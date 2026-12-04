@@ -104,6 +104,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ### Fixed
 
 #### Devices / PyCells
+- `ihp-sg13g2`: KLayout `inductor2`/`inductor3` PCells are now drawn on the 5 nm grid when `d` is raised to its minimum, and the minimum the parameter dialog shows is the diameter that is drawn ([#1403](https://github.com/IHP-GmbH/IHP-Open-PDK/issues/1403)).
 - `ihp-sg13g2`, `ihp-sg13cmos5l`: KLayout RF MOS pin geometry and connectivity properties now follow the device origin shift, fixing stray pins and enlarged bounding boxes (#1354).
 - `ihp-sg13g2`, `ihp-sg13cmos5l`: KLayout `MkPin()` no longer creates a duplicate of the API's pin rectangle; pin labels are preserved.
 - `ihp-sg13g2`, `ihp-sg13cmos5l`: RF MOS PCells now create exactly one rectangle per S, D, G and optional TIE pin, removing their remaining overlapping pin copies.
@@ -140,6 +141,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Primitive GDS: rolled back incorrect `idiode*` removal
 
 #### Simulation / Tests
+- SG13G2 and SG13CMOS5L: repaired Xschem license headers in shared standard-cell schematics.
+- SG13G2: fixed Xschem control block syntax in the varicap testbench.
 - Ngspice Monte Carlo tests fix ([#1061](https://github.com/IHP-GmbH/IHP-Open-PDK/pull/1061))
 - Fixed tkinter requirements ([#1015](https://github.com/IHP-GmbH/IHP-Open-PDK/pull/1015))
 - npn13G2 annotation fix ([#621](https://github.com/IHP-GmbH/IHP-Open-PDK/pull/621))
